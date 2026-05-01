@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI工具导航 - 发现最实用的AI工具</title>
+    <meta name="description" content="汇集全网最实用的AI工具、AI写作工具、AI图像生成工具，支持分类浏览、关键词搜索，让AI提升你的工作效率">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🤖 AI工具导航</h1>
+            <nav>
+                <a href="#" class="active" data-section="tools">工具导航</a>
+                <a href="#" data-section="favorites">⭐ 我的收藏</a>
+                <a href="#" data-section="documents">📚 资源下载</a>
+                <a href="#" data-section="about">关于本站</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="ad-banner" id="topAd">
+        <a href="#" id="topAdLink" target="_blank">
+            <span id="topAdText">🎁 欢迎使用AI工具导航！发现更多实用工具</span>
+        </a>
+    </div>
+
+    <main class="container">
+        <section id="tools-section" class="section active">
+            <div class="search-filter-bar">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="搜索AI工具...">
+                    <button id="searchBtn">搜索</button>
+                </div>
+                <div class="filters">
+                    <select id="categoryFilter">
+                        <option value="">全部分类</option>
+                    </select>
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="aiFilter">
+                        <span>🤖 仅看AI工具</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="categories" id="categories"></div>
+            <div class="tools-grid" id="toolsGrid"></div>
+        </section>
+
+        <section id="favorites-section" class="section">
+            <h2>⭐ 我的收藏</h2>
+            <div class="tools-grid" id="favoritesGrid">
+                <p style="text-align:center;color:white;width:100%;">暂无收藏的工具</p>
+            </div>
+        </section>
+
+        <section id="documents-section" class="section">
+            <h2>📚 资源下载</h2>
+            <div class="documents-list" id="documentsList"></div>
+        </section>
+
+        <section id="about-section" class="section">
+            <h2>关于本站</h2>
+            <div class="about-content">
+                <p>🤖 <strong>AI工具导航</strong>是一个汇集全网优质AI工具和实用工具的导航网站。</p>
+                <p>我们致力于帮助用户快速找到合适的工具，提升工作和生活效率。</p>
+                <h3>📌 网站特点</h3>
+                <ul>
+                    <li>🛠️ 分类清晰，查找方便</li>
+                    <li>🤖 聚焦AI工具，紧跟潮流</li>
+                    <li>🔍 强力搜索，快速定位</li>
+                    <li>⭐ 收藏功能，个性化管理</li>
+                    <li>📱 响应式设计，手机也能用</li>
+                </ul>
+                <h3>💰 如何盈利</h3>
+                <p>本站通过展示广告来维持运营，希望为您提供更好的服务。欢迎点击广告支持我们！</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 AI工具导航 - 让AI提升效率 | <a href="mailto:contact@example.com">联系站长</a></p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

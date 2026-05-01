@@ -1,0 +1,38 @@
+{
+  "categories": [
+    { "id": 1, "name": "实用工具", "icon": "🛠️", "sort_order": 1 },
+    { "id": 2, "name": "AI工具", "icon": "🤖", "sort_order": 2 },
+    { "id": 3, "name": "设计工具", "icon": "🎨", "sort_order": 3 },
+    { "id": 4, "name": "开发工具", "icon": "💻", "sort_order": 4 }
+  ],
+  "tools": [
+    { "id": 1, "name": "在线计算器", "description": "功能强大的在线计算工具", "url": "https://www.calculator.net", "category_id": 1, "tags": "计算器,工具", "icon": "🔢", "is_ai_tool": 0, "views": 128 },
+    { "id": 2, "name": "在线翻译", "description": "支持多国语言的在线翻译", "url": "https://translate.google.com", "category_id": 1, "tags": "翻译,语言", "icon": "🌐", "is_ai_tool": 0, "views": 256 },
+    { "id": 3, "name": "PDF转Word", "description": "在线PDF格式转换工具", "url": "https://smallpdf.com", "category_id": 1, "tags": "PDF,转换", "icon": "📄", "is_ai_tool": 0, "views": 189 },
+    { "id": 4, "name": "二维码生成器", "description": "在线生成和扫描二维码", "url": "https://www.qrcode-monkey.com", "category_id": 1, "tags": "二维码,工具", "icon": "📱", "is_ai_tool": 0, "views": 145 },
+    { "id": 5, "name": "ChatGPT", "description": "OpenAI的AI对话助手", "url": "https://chat.openai.com", "category_id": 2, "tags": "AI,聊天", "icon": "🤖", "is_ai_tool": 1, "views": 1024 },
+    { "id": 6, "name": "Claude", "description": "Anthropic的AI助手", "url": "https://claude.ai", "category_id": 2, "tags": "AI,聊天", "icon": "🧠", "is_ai_tool": 1, "views": 856 },
+    { "id": 7, "name": "Midjourney", "description": "AI图像生成工具", "url": "https://midjourney.com", "category_id": 2, "tags": "AI,图像生成", "icon": "🖼️", "is_ai_tool": 1, "views": 968 },
+    { "id": 8, "name": "DALL-E", "description": "OpenAI的图像生成AI", "url": "https://openai.com/dall-e-3", "category_id": 2, "tags": "AI,图像", "icon": "🎨", "is_ai_tool": 1, "views": 724 },
+    { "id": 9, "name": "Suno AI", "description": "AI音乐生成器", "url": "https://suno.com", "category_id": 2, "tags": "AI,音乐", "icon": "🎵", "is_ai_tool": 1, "views": 632 },
+    { "id": 10, "name": "Gemini", "description": "Google的AI对话助手", "url": "https://gemini.google.com", "category_id": 2, "tags": "AI,聊天", "icon": "✨", "is_ai_tool": 1, "views": 548 },
+    { "id": 11, "name": "Figma", "description": "在线UI设计工具", "url": "https://figma.com", "category_id": 3, "tags": "设计,UI", "icon": "🎨", "is_ai_tool": 0, "views": 412 },
+    { "id": 12, "name": "Canva", "description": "在线平面设计工具", "url": "https://canva.com", "category_id": 3, "tags": "设计,平面", "icon": "✨", "is_ai_tool": 0, "views": 389 },
+    { "id": 13, "name": "Sketch", "description": "专业UI设计工具", "url": "https://sketch.com", "category_id": 3, "tags": "设计,UI", "icon": "✏️", "is_ai_tool": 0, "views": 267 },
+    { "id": 14, "name": "Unsplash", "description": "免费高质量图片素材", "url": "https://unsplash.com", "category_id": 3, "tags": "图片,素材", "icon": "📷", "is_ai_tool": 0, "views": 534 },
+    { "id": 15, "name": "VS Code", "description": "微软代码编辑器", "url": "https://code.visualstudio.com", "category_id": 4, "tags": "开发,编辑器", "icon": "💻", "is_ai_tool": 0, "views": 823 },
+    { "id": 16, "name": "GitHub", "description": "全球最大代码托管平台", "url": "https://github.com", "category_id": 4, "tags": "开发,Git", "icon": "🐙", "is_ai_tool": 0, "views": 945 },
+    { "id": 17, "name": "CodePen", "description": "前端代码分享平台", "url": "https://codepen.io", "category_id": 4, "tags": "开发,前端", "icon": "🖋️", "is_ai_tool": 0, "views": 378 },
+    { "id": 18, "name": "Stack Overflow", "description": "程序员问答社区", "url": "https://stackoverflow.com", "category_id": 4, "tags": "开发,问答", "icon": "❓", "is_ai_tool": 0, "views": 612 },
+    { "id": 19, "name": "Notion", "description": "强大的笔记和协作工具", "url": "https://notion.so", "category_id": 1, "tags": "笔记,办公", "icon": "📝", "is_ai_tool": 0, "views": 445 },
+    { "id": 20, "name": "TinyPNG", "description": "在线图片压缩工具", "url": "https://tinypng.com", "category_id": 1, "tags": "图片,压缩", "icon": "🗜️", "is_ai_tool": 0, "views": 298 }
+  ],
+  "documents": [
+    { "id": 1, "title": "JavaScript入门教程", "description": "适合初学者的JavaScript学习资料", "file_type": "PDF", "file_size": "2 MB", "downloads": 45 },
+    { "id": 2, "title": "AI工具使用指南", "description": "主流AI工具的详细使用教程", "file_type": "PDF", "file_size": "3.5 MB", "downloads": 78 },
+    { "id": 3, "title": "UI设计规范手册", "description": "设计师必备的设计规范参考", "file_type": "PDF", "file_size": "2.5 MB", "downloads": 56 }
+  ],
+  "ads": [
+    { "id": 1, "title": "欢迎使用", "position": "top", "description": "发现更多实用AI工具", "link_url": "#", "is_active": 1 }
+  ]
+}
